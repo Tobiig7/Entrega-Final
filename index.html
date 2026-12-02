@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrega</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="encabezado">
+         <img src="Logo.png" alt="Logo del sitio" class="logo">
+            <button id="btn-carrito" class="btn-carrito">
+        <i class="fa-solid fa-truck"></i> Ver carrito
+        (<span id="cantidad-carrito">0</span>)
+            </button>
+            <section id="carrito">
+                    <h2>Carrito</h2>
+                    <div id="lista-carrito"></div>
+                    <h3>Total: $<span id="total">0</span></h3>
+                    <button id="finalizarCompra">Finalizar compra</button>
+                </section>
+    </header>
+    <nav class="barra-navegacion">
+        <ul>
+            <li><a href="#encabezado">Inicio</a></li>
+            <li><a href="#catalogo">Catalogo</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+            <li><a href="#resenias">Reseñas</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section id="inicio">
+            <h2>Bienvenido a GameVerse – Todos los videojuegos en un solo lugar.</h2>
+
+<h3>Tu tienda de videojuegos de nueva generación. Explorá los lanzamientos más esperados, ediciones completas y los grandes títulos que marcan tendencia. Encontrá tus próximos juegos favoritos en un solo lugar, con precios claros y acceso rápido a todo el catálogo.</h3>
+
+        </section>
+        <section id="catalogo">
+            <h4>Nuestro catalogo</h4>
+            <article class="categoria1">
+                <h2 class="titulo">Videojuegos en tendencia</h2>
+                <div class="descripcion">
+                <p>Los favoritos de la semana. Lanzamientos destacados y éxitos indiscutidos listos para tu biblioteca.</p>
+                <ul>
+                    <li>Son los más jugados de la temporada: Concentran la mayor cantidad de jugadores activos, transmisiones y conversaciones en la comunidad gamer.</li>
+                    <li>Reúnen lo mejor de cada género: Desde acción y supervivencia hasta simulación deportiva, hay opciones para cada estilo de jugador.</li>
+                    <li>Incluyen los grandes referentes de la industria: Títulos desarrollados por los estudios más reconocidos, con calidad técnica de primer nivel.</li>
+                </ul>
+                <p>Todos los precios en dolares.</p>
+                <div id="contenedor-productos" class="grid-productos"></div>
+                </div>
+
+                    <!--<img src="presentacion.jpeg" alt="Presentacion" class="imagen1">-->
+            </article>
+            <article class="categoria2">
+                <h2 class="titulo">Todo nuestro catalogo</h2>
+                <div class="descripcion">
+                    <h2>Todos los precios en dolares.</h2>
+                    <div id="contenedor-productos2" class="grid-productos"></div>
+                </div>
+                <!--<img src="pintura.jpeg" alt="Logo del sitio" class="imagen2">-->
+            </article>
+        </section>
+    <section id="resenias">
+        <h2>Reseñas</h2>
+        <div class="grid-resenias">
+            <div class="resenia">
+                <p>Muy buen servicio y recomendable!</p>
+                <span> Juan Dominguez</span>
+            </div>
+            <div class="resenia">
+                <p>Muy buena atencion y super recomendable</p>
+                <span>Marta Rodriguez</span>
+            </div>
+                <div class="resenia">
+                <p>Todo muy rapido, gran atencion y grandes precios. Volveré a comprar pronto!.</p>
+                <span>Samuel De Luque</span>
+            </div>
+        </div>
+    </section>
+    </main>
+    <footer>
+            <h2>Contacto</h2>
+            <section id = "contacto">
+            <a href="https://www.instagram.com" target="_blank">
+                <img src="instagram.png" alt="Instagram" width="100">
+            </a>
+            <i class="fa-brands fa-whatsapp">+54 11 6128-1399</i>
+            <i class="fa-solid fa-envelope">gameverse@gmail.com</i>
+        </section>
+            <form action="https://formspree.io/f/mqpajwdq" method="post" autocomplete="on">
+                <label><input size="100%" type="text" name="nombre" placeholder="Nombre" required style= "height: 30px";></label>
+                <label><input size="100%" type="text" name="apellido" placeholder="Apellido" required style= "height: 30px";></label>
+                <label><input size="100%" type="number" name="celular" placeholder="celular" required style= "height: 30px";></label>
+                <label><input size="100%" type="email" name="correo" placeholder="Email" required style= "height: 30px";></label>
+                <textarea name="mensaje" placeholder="Mensaje" required style= "height: 50px";></textarea></label><br>
+                <button type="submit" style="width: 116px; height:30px;">Enviar</button><br>
+                </table>
+            </form>
+    </footer>
+</body>
+</html>

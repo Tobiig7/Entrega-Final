@@ -1,1 +1,2 @@
-# Entrega-Final
+ Este es el proyecto final del curso Front - End JS. En este proyecto, utilizamos CSS, HTML y JS para crear una pagina web de E-Commerse. Adapté y modifiqué los archivos HTML y CSS de la pre-entrega para esté proyecto.
+Utilizando flexbox, grid, cuestionarios, imagenes, etiquetas semanticas en HTML, eventos, alertas y ciclos en JS, etc.
